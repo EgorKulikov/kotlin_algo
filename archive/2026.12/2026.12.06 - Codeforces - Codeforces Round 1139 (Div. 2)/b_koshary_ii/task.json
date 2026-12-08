@@ -1,0 +1,26 @@
+{
+  "name" : "B. Koshary II",
+  "testType" : "MULTI_NUMBER",
+  "input" : {
+    "type" : "STANDARD"
+  },
+  "output" : {
+    "type" : "STANDARD"
+  },
+  "location" : "src/main/kotlin/tasks/b_koshary_ii",
+  "vmArgs" : "-Xmx256M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.b_koshary_ii.BKosharyII",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ ],
+  "date" : "2026.12.06",
+  "contestName" : "Codeforces - Codeforces Round 1139 (Div. 2)",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "url" : "https://codeforces.com/contest/2294/problem/B"
+}

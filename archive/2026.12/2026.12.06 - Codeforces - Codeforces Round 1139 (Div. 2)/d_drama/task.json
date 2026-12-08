@@ -1,0 +1,30 @@
+{
+  "name" : "D. Drama",
+  "testType" : "MULTI_NUMBER",
+  "input" : {
+    "type" : "STANDARD",
+    "fileName" : "input.txt"
+  },
+  "output" : {
+    "type" : "STANDARD",
+    "fileName" : "output.txt"
+  },
+  "location" : "src/main/kotlin/tasks/d_drama",
+  "vmArgs" : "-Xmx256M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.d_drama.DDrama",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ ],
+  "date" : "2026.12.06",
+  "contestName" : "Codeforces - Codeforces Round 1139 (Div. 2)",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "interactor" : "net.egork.chelper.tester.StdinInteractor",
+  "url" : "https://codeforces.com/contest/2294/problem/D",
+  "generator" : "tasks.d_drama.DDramaGenerator"
+}
