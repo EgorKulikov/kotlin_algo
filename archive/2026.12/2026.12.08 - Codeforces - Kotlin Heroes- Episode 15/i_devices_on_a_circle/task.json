@@ -1,0 +1,30 @@
+{
+  "name" : "I. Devices on a Circle",
+  "testType" : "MULTI_NUMBER",
+  "input" : {
+    "type" : "STANDARD",
+    "fileName" : "input.txt"
+  },
+  "output" : {
+    "type" : "STANDARD",
+    "fileName" : "output.txt"
+  },
+  "location" : "src/main/kotlin/tasks/i_devices_on_a_circle",
+  "vmArgs" : "-Xmx1024M -Xss64M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.i_devices_on_a_circle.IDevicesOnACircle",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ "tasks.i_devices_on_a_circle.IDevicesOnACircleTestCase" ],
+  "date" : "2026.12.08",
+  "contestName" : "Codeforces - Kotlin Heroes: Episode 15",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "interactor" : "net.egork.chelper.tester.StdinInteractor",
+  "url" : "https://codeforces.com/contest/2282/problem/I",
+  "release" : true
+}

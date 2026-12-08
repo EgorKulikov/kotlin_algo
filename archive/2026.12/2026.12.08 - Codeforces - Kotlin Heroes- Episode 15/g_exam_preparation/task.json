@@ -1,0 +1,28 @@
+{
+  "name" : "G. Exam Preparation",
+  "testType" : "MULTI_NUMBER",
+  "input" : {
+    "type" : "STANDARD"
+  },
+  "output" : {
+    "type" : "STANDARD"
+  },
+  "location" : "src/main/kotlin/tasks/g_exam_preparation",
+  "vmArgs" : "-Xmx1024M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.g_exam_preparation.GExamPreparation",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ ],
+  "date" : "2026.12.08",
+  "contestName" : "Codeforces - Kotlin Heroes: Episode 15",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "url" : "https://codeforces.com/contest/2282/problem/G",
+  "generator" : "tasks.g_exam_preparation.GExamPreparationGenerator",
+  "release" : false
+}
