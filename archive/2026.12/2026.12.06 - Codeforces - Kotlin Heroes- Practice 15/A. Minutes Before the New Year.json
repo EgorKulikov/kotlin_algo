@@ -1,0 +1,35 @@
+{
+  "name" : "A. Minutes Before the New Year",
+  "testType" : "MULTI_NUMBER",
+  "input" : {
+    "type" : "STANDARD",
+    "fileName" : "input.txt"
+  },
+  "output" : {
+    "type" : "STANDARD",
+    "fileName" : "output.txt"
+  },
+  "tests" : [ {
+    "input" : "5\n23 55\n23 0\n0 1\n4 20\n23 59\n",
+    "output" : "5\n60\n1439\n1180\n1\n",
+    "index" : 0,
+    "active" : true
+  } ],
+  "location" : "src/main/kotlin/tasks",
+  "vmArgs" : "-Xmx256M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.AMinutesBeforeTheNewYear",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ ],
+  "date" : "2026.12.06",
+  "contestName" : "Codeforces - Kotlin Heroes: Practice 15",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "interactor" : "net.egork.chelper.tester.Interactor",
+  "url" : "https://codeforces.com/contest/2286/problem/A"
+}

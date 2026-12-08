@@ -1,0 +1,35 @@
+{
+  "name" : "B. Diverse Strings",
+  "testType" : "MULTI_NUMBER",
+  "input" : {
+    "type" : "STANDARD",
+    "fileName" : "input.txt"
+  },
+  "output" : {
+    "type" : "STANDARD",
+    "fileName" : "output.txt"
+  },
+  "tests" : [ {
+    "input" : "8\nfced\nxyz\nr\ndabcef\naz\naa\nbad\nbabc\n",
+    "output" : "Yes\nYes\nYes\nYes\nNo\nNo\nNo\nNo\n",
+    "index" : 0,
+    "active" : true
+  } ],
+  "location" : "src/main/kotlin/tasks",
+  "vmArgs" : "-Xmx256M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.BDiverseStrings",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ ],
+  "date" : "2026.12.06",
+  "contestName" : "Codeforces - Kotlin Heroes: Practice 15",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "interactor" : "net.egork.chelper.tester.Interactor",
+  "url" : "https://codeforces.com/contest/2286/problem/B"
+}
