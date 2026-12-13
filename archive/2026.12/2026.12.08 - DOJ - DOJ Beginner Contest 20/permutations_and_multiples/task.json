@@ -1,0 +1,26 @@
+{
+  "name" : "Permutations and Multiples",
+  "testType" : "SINGLE",
+  "input" : {
+    "type" : "STANDARD"
+  },
+  "output" : {
+    "type" : "STANDARD"
+  },
+  "location" : "src/main/kotlin/tasks/permutations_and_multiples",
+  "vmArgs" : "-Xmx1024M",
+  "mainClass" : "Main",
+  "taskClass" : "tasks.permutations_and_multiples.PermutationsAndMultiples",
+  "checkerClass" : "net.egork.chelper.checkers.TokenChecker",
+  "checkerParameters" : "",
+  "testClasses" : [ ],
+  "date" : "2026.12.08",
+  "contestName" : "DOJ - DOJ Beginner Contest 20",
+  "truncate" : true,
+  "inputClass" : "net.egork.io.InputReader",
+  "outputClass" : "net.egork.io.OutputWriter",
+  "includeLocale" : false,
+  "failOnOverflow" : true,
+  "interactive" : false,
+  "url" : "https://doj.kr/en/problems/2238?contest=87096ea8-3cb0-466a-9cf2-16cbbaa86bbc"
+}
